@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.watermenon09.spikesheet",
+      "sha256_cert_fingerprints": [
+        "AD:A7:B0:DE:1F:BE:01:36:50:A1:AA:05:64:1E:AD:46:42:9C:06:CC:83:50:B4:74:80:CA:42:01:A7:40:19:54"
+      ]
+    }
+  }
+]
